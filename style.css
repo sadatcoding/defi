@@ -1,0 +1,74 @@
+:root {
+  --bg: #f5f5f5;
+  --text: #333;
+  --accent: #4caf50;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+.container {
+  max-width: 650px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background: white;
+}
+
+blockquote {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.author {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 6px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+h4{
+  text-transform: uppercase;
+  font-size: 25px;
+  letter-spacing: 5px;
+  animation: defi 1.2s linear infinite;
+}
+@keyframes defi{
+  0%{
+    color: yellow;
+    box-shadow: 0 0 10px;
+  }
+}
+button:hover {
+  opacity: 0.85;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+select, input[type="color"] {
+  margin: 5px;
+  padding: 5px;
+}

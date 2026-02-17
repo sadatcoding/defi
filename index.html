@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur de citations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <blockquote id="quote">Citation…</blockquote>
+    <div class="author" id="author">Auteur</div>
+
+    <div class="controls">
+      <button id="new-quote">Nouvelle citation</button>
+      <button id="copy">Copier la citation</button>
+      <button id="tweet">Partager sur X</button>
+      <button id="restart">Relancer la rotation</button>
+    </div>
+
+    <!-- Les boutons supplémentaires seront créés par JS -->
+
+    <hr style="margin:20px 0;">
+
+    <h4>
+      <span>p</span><span>e</span><span>r</span><span>s</span><span>o</span><span>n</span><span>n</span><span>a</span><span>l</span><span>i</span><span>s</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span></h4>
+    <label>Police :
+      <select id="font-select">
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="'Courier New', monospace">Courier</option>
+        <option value="'Times New Roman', serif">Times</option>
+      </select>
+    </label>
+    <label>Couleur du texte :
+      <input type="color" id="text-color" value="#333333">
+    </label>
+    <label>Couleur du fond :
+      <input type="color" id="bg-color" value="#f5f5f5">
+    </label>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
